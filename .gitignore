@@ -77,9 +77,10 @@ htmlcov/
 # Rust (Cargo)
 # ==========================================
 /target/
-Cargo.lock
 **/*.rs.bk
 *.pdb
+
+# Cargo.lock is intentionally tracked for reproducible application builds.
 
 # ==========================================
 # Node.js / npm / yarn / pnpm
